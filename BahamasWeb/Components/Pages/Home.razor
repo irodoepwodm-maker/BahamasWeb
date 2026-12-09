@@ -1,0 +1,91 @@
+﻿@page "/"
+@using DiscoverBahamas.components
+@rendermode InteractiveServer
+<PageTitle>
+
+
+
+
+
+Discover THe Bahamas</PageTitle>
+
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to The Bahamas</h1>
+        
+        <p>Discover Beautiful beaches, amazing islands, and rich culture.</p>
+        <NavLink href="/Islands"><button class="btn btn-warning">Explore Our Islands</button></NavLink>
+    </div>
+</section>
+<section class="container my-5">
+    <h2 class="text-center">Featured Destinations</h2>
+    <div class="row">
+        @foreach (var island in featuredIslands)
+        {
+            
+            <div class="col-4 mb-3">
+                <div class="card h-100">
+                    <img style="height: 15em; width: auto" src="@island.Image" class="card-img-top" alt="@island.Name">
+                
+                    <div class="card-body">
+                        <h4>@island.Name</h4>
+                        <p>@island.Description</p>
+                    </div> 
+                </div>
+            </div>
+            
+        }
+    </div>
+            
+</section>
+<section class="facts-sections text-center">
+    <p>@currentFact</p>
+    <button class="btn-btn-primary" @onclick="showRandomFact">
+        show random fact
+    </button>
+</section>
+@code{
+    
+
+    private List<Island> featuredIslands = new()
+    {
+        new Island()
+        {
+            Name = "New Providence",
+            Description = "Home of Nassau",
+            Image = "/images/nassau.jpg"
+        },
+        new Island()
+        {
+        Name = "Eleuthera",
+        Description = "Home of the famous Pink Sand Beaches",
+        Image = "/images/Eleuthera.jpg"
+    },
+        new Island()
+        {
+            Name = "Cat Island",
+            Description = "Don't go out at night",
+            Image = "/images/Cat_Island.jpg"
+        }
+        
+    };
+
+    private List<String> facts = new()
+    {
+        "The Bahamas have around 700 Islands and cays.",
+        "The capital of the Bahamas is Nassau.",
+        "The Bahamas gained it's Independence in 1973.",
+        "The Bahamas has the third-largest barrier reef system."
+    };
+
+    private String currentFact = " ";
+
+    private void showRandomFact()
+    {
+        Random rand = new Random();
+        int Index =  rand.Next(facts.Count);
+        currentFact = facts[Index];
+    }
+
+}

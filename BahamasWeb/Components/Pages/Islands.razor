@@ -1,0 +1,69 @@
+﻿@page "/Islands"
+@rendermode InteractiveServer
+@using DiscoverBahamas.components
+
+<h3>Islands</h3>
+<div class="container m-5">
+    <h1>Explore Our Islands</h1>
+    <p>Discover the beautiful Islands of The Bahamas</p>
+    <input class="form-control mb-4" placeholder="Search For an Island. . ." @bind="searchText" @bind:event="oninput"/>
+    <div class="mb-4">
+        <label class="form-label">Select A Region</label>
+        <select @bind="selectRegion">
+            <option value="All">All Regions</option>
+            <option value="North">Northern Bahamas</option>
+            <option value="South">Southern Bahamas</option>
+            <option value="East">Eastern Bahamas</option>
+            <option value="West">Western Bahamas</option>
+            <option value="Central">Central Bahamas</option>
+        </select>
+    </div>
+    <div class="row">
+        @foreach (var island in filteredIslands)
+        {
+            
+
+            <div class="col-12 mb-4">
+                <div class="card h-100">
+                    <img style="height: 15em; width: auto" src="@island.Image" class="card-img-top" alt="@island.Name">
+
+                    <div class="card-body">
+                        <h4>@island.Name</h4>
+                        <p>@island.Description</p>
+                        <a href="/Islands/@island.Slug"><button class="btn btn-primary">INFO</button></a>
+                    </div>
+                </div>
+            </div>
+
+        }
+    </div>
+    
+</div>
+
+
+
+
+
+@code {
+    private string searchText = string.Empty;
+    private Island? selectedIsland;
+    private string selectRegion = "All";
+
+    public List<Island> island = IslandsData.Islands;
+
+    private IEnumerable<Island>filteredIslands => island.Where(i => (selectRegion == "All"|| i.Region == selectRegion) && i.Name.Contains(searchText, StringComparison.OrdinalIgnoreCase));
+
+    private void showDetails(Island island)
+    {
+        selectedIsland = island;
+    }
+
+    private void closeDetail()
+    {
+        selectedIsland = null;
+    }
+
+
+
+
+}

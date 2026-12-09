@@ -1,0 +1,7 @@
+C:\Users\moxey\RiderProjects\BahamasWeb\BahamasWeb\bin\Release\net10.0\publish\BahamasWeb.exe
+C:\Users\moxey\RiderProjects\BahamasWeb\BahamasWeb\bin\Release\net10.0\publish\appsettings.Development.json
+C:\Users\moxey\RiderProjects\BahamasWeb\BahamasWeb\bin\Release\net10.0\publish\appsettings.json
+C:\Users\moxey\RiderProjects\BahamasWeb\BahamasWeb\bin\Release\net10.0\publish\BahamasWeb.dll
+C:\Users\moxey\RiderProjects\BahamasWeb\BahamasWeb\bin\Release\net10.0\publish\BahamasWeb.runtimeconfig.json
+C:\Users\moxey\RiderProjects\BahamasWeb\BahamasWeb\bin\Release\net10.0\publish\BahamasWeb.pdb
+C:\Users\moxey\RiderProjects\BahamasWeb\BahamasWeb\bin\Release\net10.0\publish\BahamasWeb.deps.json

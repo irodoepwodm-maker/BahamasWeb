@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "u5fyHk6Vxdg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\moxey\\RiderProjects\\BahamasWeb\\BahamasWeb\\BahamasWeb.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\moxey\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.11\\microsoft.aspnetcore.app.internal.assets.10.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}

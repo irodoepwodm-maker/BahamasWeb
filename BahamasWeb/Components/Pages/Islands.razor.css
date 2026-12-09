@@ -1,0 +1,22 @@
+﻿.card{
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    
+}
+.card:hover{
+    height:200px;
+    object-fit: cover;
+}
+.facts-sections{
+    background-color: #0a58ca;
+    padding: 60px 20px;
+    
+}
+@media (max-width: 768px) {
+    .hero-content{
+        font-size: 32px;
+    }
+    
+}

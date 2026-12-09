@@ -1,0 +1,54 @@
+.bahamas-navbar[b-kqrwwn5g3z]{
+    background-color: #ff0000;
+    padding: 18px 25px;
+}
+.nav-container[b-kqrwwn5g3z]{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+}
+.nav-brand[b-kqrwwn5g3z]{
+    color: #ffb200;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.nav-Link[b-kqrwwn5g3z]{
+    display: flex;
+    gap: 25px;
+}
+.nav-Link a[b-kqrwwn5g3z]{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 16px;
+}
+.menu-toggle[b-kqrwwn5g3z]{
+    display: none;
+    background: none;
+    color: aliceblue;
+    font-size: 20px;
+    cursor: pointer;
+
+}
+@media(max-width: 80px){
+    .menu-toggle[b-kqrwwn5g3z]{
+        display: block;
+    }
+    .nav-Link[b-kqrwwn5g3z]{
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: aliceblue;
+        padding: 25px;
+        z-index: 1000;
+
+    }
+    .nav-Link.show[b-kqrwwn5g3z]{
+        display: flex;
+    }
+}

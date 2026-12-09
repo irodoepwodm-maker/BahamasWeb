@@ -1,0 +1,19 @@
+﻿.hero{
+    background: url('/images/Bahamas.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 26.125em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+.hero-content h1{
+    font-size: 40px;
+    font-weight: bold;
+    
+}
+.hero p{
+    font-size: 20px;
+}

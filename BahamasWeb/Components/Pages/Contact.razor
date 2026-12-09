@@ -1,0 +1,42 @@
+﻿@page "/Contact"
+@using System.ComponentModel.DataAnnotations
+<h3>Contact</h3>
+<section style="text-align: center; column-count: 1">
+    
+    <EditForm Model="@info" OnValidSubmit="@FormSubmitted" @FormName="Sender">
+        <label>First Name</label>
+        <InputText @bind-Value="info.FName"/>
+        <label>Last Name</label>
+        <InputText @bind-Value="info.Lname"/>
+        <label>Email</label>
+        <InputText @bind-Value="info.Email"/>
+        <label>Message</label>
+        <InputTextArea @bind-Value="info.Message"/>
+        <NavLink href="/">
+            <Button @onclick="@FormSubmitted">Submit</Button>
+        </NavLink>
+        
+    </EditForm>
+</section>
+
+@code {
+    string Status = "";
+    Info info = new Info();
+
+    void FormSubmitted()
+    {
+        Status = "Form submitted";
+        // Post data to the server, etc
+    }
+    public class Info
+    {
+        [Required]
+        public string FName { get; set; } = " ";
+
+        public string Lname { get; set; }= " ";
+        [Required]
+        public string Email { get; set; }= " ";
+        [Required]
+        public string Message { get; set; }= " ";
+    }
+}
