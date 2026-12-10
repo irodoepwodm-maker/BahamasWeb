@@ -129,7 +129,7 @@
                         Name = "Bimini",
                         Description = "The Islands of Legends",
                         Slug="bimini",
-                        Image = "/images/Bimimi.jpg",
+                        Image = "/images/Bimini.jpg",
                         Region = "North",
                         Capital = "Alice Town",
                         Attractions = ["Swim with sharks","Take a flight in a sea plane","go fishing"],
